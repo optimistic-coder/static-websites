@@ -1,4 +1,3 @@
-
 name: Deploy Multiple Static Websites
 
 on:
@@ -17,12 +16,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -35,10 +30,8 @@ jobs:
         run: |
           mkdir -p dist/ramtekadi
           mkdir -p dist/bhaktniwas
-
           cp -a "raam tekadi project/." dist/ramtekadi/
           cp -a "BhaktNiwas/." dist/bhaktniwas/
-
           touch dist/.nojekyll
 
       - name: Upload Pages artifact
@@ -46,6 +39,14 @@ jobs:
         with:
           path: dist
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
