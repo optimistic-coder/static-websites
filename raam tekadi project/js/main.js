@@ -49,6 +49,42 @@
     });
   }
 
+  /* --- Dropdown navigation ------------------------------------------------ */
+  var navParents = Array.prototype.slice.call(document.querySelectorAll(".nav-parent"));
+
+  function closeDropdowns(except) {
+    navParents.forEach(function (btn) {
+      var item = btn.closest(".nav-item");
+      if (!item || item === except) return;
+      item.classList.remove("is-open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  navParents.forEach(function (btn) {
+    btn.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var item = btn.closest(".nav-item");
+      if (!item) return;
+      var willOpen = !item.classList.contains("is-open");
+      closeDropdowns(item);
+      item.classList.toggle("is-open", willOpen);
+      btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+    });
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".nav-item")) closeDropdowns(null);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeDropdowns(null);
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 1024) closeDropdowns(null);
+  });
+
   /* --- Scroll reveal ------------------------------------------------------ */
   var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
 

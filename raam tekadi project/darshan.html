@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js");</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>दर्शनीय स्थल · श्री तीर्थ रामटेकड़ी, उदासीनगढ़</title>
-<meta name="description" content="रामटेकड़ी के दर्शनीय स्थल — आदि धूना, सुख पंथ लोक गुफा, छोटे व बड़े शिवजी मंदिर, गौशाला, अन्न भंडार और उदासीनगढ़ की प्राचीर।">
+<title>मंदिर व दर्शन · श्री तीर्थ रामटेकड़ी, उदासीनगढ़</title>
+<meta name="description" content="श्री तीर्थ रामटेकड़ी के मंदिर व दर्शन — अनगढ़ महादेव, पंचदेव मंदिर, उदासीन गुफा, चन्द्र भगवान, गुरूनानक देव, समाधि मंदिर, पंचधुना और सुख पन्थ लोक गुफा।">
 <meta name="theme-color" content="#360c06">
 <link rel="alternate" hreflang="hi" href="darshan.html">
 <link rel="alternate" hreflang="en" href="darshan-en.html">
+<meta property="og:title" content="मंदिर व दर्शन · श्री तीर्थ रामटेकड़ी, उदासीनगढ़">
+<meta property="og:description" content="श्री तीर्थ रामटेकड़ी के मंदिर व दर्शन — अनगढ़ महादेव, पंचदेव मंदिर, उदासीन गुफा, चन्द्र भगवान, गुरूनानक देव, समाधि मंदिर, पंचधुना और सुख पन्थ लोक गुफा।">
+<meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,11 +47,64 @@
 
     <nav class="nav" id="primaryNav" aria-label="मुख्य मेन्यू">
       <a href="index.html">मुख्य पृष्ठ</a>
-      <a href="baba-shardaram.html">जीवन परिचय</a>
-      <a href="ramtekdi-itihas.html">आश्रम का इतिहास</a>
-      <a href="darshan.html" class="active" aria-current="page">दर्शनीय स्थल</a>
-      <a href="gallery.html">चित्र दीर्घा</a>
-      <a href="contact.html">संपर्क</a>
+      <div class="nav-item">
+        <button class="nav-parent" type="button" aria-expanded="false">परिचय</button>
+        <div class="nav-dropdown">
+          <a href="parichay.html">आश्रम का संक्षिप्त परिचय</a>
+          <a href="baba-shardaram.html">श्री १०८ बाबा शारदारामजी</a>
+          <a href="baba-bholaram.html">श्री १०८ बाबा भोलारामजी</a>
+          <a href="baba-purandas.html">श्री १०८ बाबा पूरनदासजी</a>
+          <a href="ramtekdi-itihas.html">आश्रम का इतिहास</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-parent active" type="button" aria-expanded="false">मंदिर</button>
+        <div class="nav-dropdown">
+          <a href="darshan.html#mandir">मंदिर</a>
+          <a href="darshan.html#panchdev">पंचदेव मंदिर</a>
+          <a href="darshan.html#udasin-gupha">ॐ महात्मा मुनि उदासीन गुफा</a>
+          <a href="darshan.html#chandra">श्री चन्द्र भगवान का मंदिर</a>
+          <a href="darshan.html#nanak">श्री गुरूनानक देव का मंदिर</a>
+          <a href="darshan.html#samadhi-shardaram">सद्गुरू बाबा शारदारामजी का समाधि मंदिर</a>
+          <a href="darshan.html#panchdhuna">पंचधुना मंदिर</a>
+          <a href="darshan.html#samadhi-bholaram">सद्गुरू बाबा भोलारामजी का समाधि मंदिर</a>
+          <a href="darshan.html#sukh-panth">सुख पन्थ लोक गुफा</a>
+          <a href="darshan.html#adi-dhuna">सन् १९२० · बाबाजी का प्रथम धुना</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-parent" type="button" aria-expanded="false">आश्रम परिसर</button>
+        <div class="nav-dropdown">
+          <a href="parisar.html">आश्रम परिसर</a>
+          <a href="parisar.html#bhojanalay">आश्रम का भोजनालय</a>
+          <a href="parisar.html#gaushala">गौशाला</a>
+          <a href="parisar.html#yajna">यज्ञ मंदिर</a>
+          <a href="parisar.html#satsang">सत्संग भवन</a>
+          <a href="parisar.html#nirgun">निर्गुण महारामायण मंदिर</a>
+          <a href="parisar.html#sant-niwas">संत निवास</a>
+          <a href="parisar.html#bhakt-niwas">भक्त निवास</a>
+          <a href="parisar.html#baba-niwas">सद्गुरू बाबाजी का निवास स्थान</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-parent" type="button" aria-expanded="false">ग्रंथ व गतिविधियां</button>
+        <div class="nav-dropdown">
+          <a href="granth.html">प्रकाशित ग्रंथ</a>
+          <a href="gatividhiyan.html#gatividhiyan">गतिविधियां</a>
+          <a href="gatividhiyan.html#utsav">वार्षिक उत्सव</a>
+          <a href="gatividhiyan.html#anubhav">भक्तों के अनुभव</a>
+        </div>
+      </div>
+      <a href="gallery.html">गैलरी</a>
+      <div class="nav-item">
+        <button class="nav-parent" type="button" aria-expanded="false">पहुँचें</button>
+        <div class="nav-dropdown">
+          <a href="contact.html">संपर्क व पता</a>
+          <a href="contact.html#road">सड़क मार्ग</a>
+          <a href="contact.html#rail">रेल मार्ग</a>
+          <a href="contact.html#air">हवाई मार्ग</a>
+        </div>
+      </div>
     </nav>
 
     <div class="header-actions">
@@ -66,214 +122,175 @@
     <div class="wrap page-hero__inner">
       <ol class="breadcrumb">
         <li><a href="index.html">मुख्य पृष्ठ</a></li>
-        <li>दर्शनीय स्थल</li>
+        <li>मंदिर व दर्शन</li>
       </ol>
-      <p class="eyebrow" style="color:var(--gold-soft);">॥ आश्रम दर्शन ॥</p>
-      <h1>आदि धूने से गढ़ तक — सात दर्शनीय स्थल</h1>
-      <p>
-        उदासीनगढ़ के भीतर अनेक देवालय और परमार्थ की प्रवृत्तियाँ हैं। यहाँ की यात्रा आदि धूने
-        से आरम्भ होकर शिव-मंदिरों, गौशाला और अन्न भंडार तक जाती है।
-      </p>
+      <p class="eyebrow" style="color:var(--gold-soft);">॥ मंदिर व दर्शन ॥</p>
+      <h1>मंदिर व दर्शन</h1>
+      <p>सन् १९२० के प्रथम धूने से लेकर देवालयों की श्रृंखला तक — रामटेकड़ी के पावन स्थल क्रम से।</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap split">
-
       <aside class="split__aside reveal">
         <div class="toc">
           <h3>॥ इस पृष्ठ में ॥</h3>
           <ol>
-            <li><a href="#adi-dhuna">आदि धूना</a></li>
-            <li><a href="#gupha">सुख पंथ लोक गुफा</a></li>
-            <li><a href="#chhote-shivji">छोटे शिवजी मंदिर</a></li>
-            <li><a href="#bade-shivji">बड़े शिवजी मंदिर</a></li>
-            <li><a href="#gaushala">गौशाला</a></li>
-            <li><a href="#bhandar">भंडार व अन्नक्षेत्र</a></li>
-            <li><a href="#gadh">गढ़ की प्राचीर व मुख्य द्वार</a></li>
+            <li><a href="#mandir">मंदिर</a></li>
+            <li><a href="#panchdev">पंचदेव मंदिर</a></li>
+            <li><a href="#udasin-gupha">ॐ महात्मा मुनि उदासीन गुफा</a></li>
+            <li><a href="#chandra">श्री चन्द्र भगवान का मंदिर</a></li>
+            <li><a href="#nanak">श्री गुरूनानक देव का मंदिर</a></li>
+            <li><a href="#samadhi-shardaram">सद्गुरू बाबा शारदारामजी का समाधि मंदिर</a></li>
+            <li><a href="#panchdhuna">पंचधुना मंदिर</a></li>
+            <li><a href="#samadhi-bholaram">सद्गुरू बाबा भोलारामजी का समाधि मंदिर</a></li>
+            <li><a href="#sukh-panth">सुख पन्थ लोक गुफा</a></li>
+            <li><a href="#adi-dhuna">सन् १९२० · बाबाजी का प्रथम धुना</a></li>
           </ol>
           <a class="btn btn--outline btn--sm" style="margin-top:1.2rem; width:100%;" href="contact.html">मार्ग देखें</a>
         </div>
       </aside>
 
-      <div class="spot-list reveal">
-
-        <!-- 1 -->
+      <div class="spot-list">
+        <article class="spot" id="mandir">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 8.5h16L12 3Z"/><path d="M6.5 8.5v9M17.5 8.5v9M12 8.5v9"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>मंदिर</h2>
+<p>तत्त्ववेत्ता बाबाजी स्वयं परब्रह्म शिवस्वरूप होते हुए लीला-वश अपने परमानन्द के लिए रामटेकड़ी पर सतोगुणी माया द्वारा सभी देवी-देवताओं का आवाहन करने लगे, और धीरे-धीरे सभी का आसन लगने लगा। आदि थड़े से आरम्भ हुई देवालयों की श्रृंखला आज तक चल रही है।</p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">अनगढ़ महादेव</h3><p>बाबाजी के हाथों से बनाये गये आदि थड़े पर <strong>अनगढ़ महादेव</strong> की स्थापना की गई — यही रामटेकड़ी का प्रथम शैव आसन है।</p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">ॐ नमः शिवाय</h3><p><em>इस स्थान का विवरण शीघ्र जोड़ा जाएगा।</em></p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">छोटे शिवजी मंदिर</h3><p>एक भक्त ने नर्मदाजी ओंकारेश्वर से लाया शिवलिंग बाबाजी के आगे रखकर कहा — “हम गृहस्थी लोगों से कोई भगवान का अपराध न बन जाए, इसलिए ये आपके पास रखे जा रहा हूँ।” बाबाजी ने केवल इतना कहा — “शिवजी अपने आप चलकर आए हैं। इनकी जो इच्छा होगी, वही होगा।” जब बिलावों और कुत्तों ने शिवजी के पास गंदगी कर दी, तब बाबाजी ने अपने हाथों से पत्थरों और मिट्टी-पानी के गारे से एक चबूतरा बनाया — उन्हीं के लिए आसन-थड़ा। इसी थड़े के पार्श्व में शिवजी का छोटा मंदिर बना, जिसे गुरु-भक्त सेठ शिवनारायणजी ने भूमि के साथ बाबाजी के चरणों में समर्पित किया। यह मंदिर छोटे शिवजी के नाम से प्रसिद्ध है; बाबाजी के हाथों बने आदि थड़े पर अनगढ़ महादेव की स्थापना की गई।</p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">बड़े शिवजी मंदिर</h3><p>बाबाजी की आज्ञा से बड़े शिव-मंदिर का निर्माण कार्य प्रारम्भ हुआ। विशाल मंदिर में शेष क्षत्रधारी गिरिनाथ भगवान शिव का दिव्य लिंग स्थापित किया गया — साथ में नंदी, कीर्तिमुख, माता पार्वती तथा गणपति के विग्रह। उसके बाद रामटेकड़ी पर देवालयों की रचना की श्रृंखला चल पड़ी, जो आज तक चल रही है। शिवजी प्रसन्न हो कैलाश से आकर रामटेकड़ी पर विराज गए — यही कारण है कि गंगोत्री से जल लेकर रामेश्वर यात्रा करने वाले साधु-सन्त-भक्त आते-जाते समय यहाँ दो-चार दिन विश्राम अवश्य करते हैं।</p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">जय हनुमान</h3><p>हिंदू धर्म में हनुमानजी को भगवान राम के परम भक्त, अतुलनीय बल, बुद्धि और साहस के प्रतीक के रूप में पूजा जाता है। उन्हें पवन पुत्र (वायु के पुत्र) और वानर सेना के नायक के रूप में जाना जाता है। पौराणिक कथाओं के अनुसार वे त्रेतायुग में भगवान शिव के ग्यारहवें रुद्रावतार हैं; उनकी माता अंजनी और पिता वानरराज केसरी थे, और पवन देव की कृपा से उनका जन्म हुआ। उन्हें अजर-अमर (चिरंजीवी) माना गया है।</p>
+<p>बचपन में उनका नाम मारुति था। एक बार सूर्य को पका फल समझकर निगलने के कारण देवराज इंद्र ने वज्र से प्रहार किया, जिससे उनकी ठोड़ी (हनु) पर चोट लगी और उनका नाम हनुमान पड़ गया। रामायण में माता सीता की खोज में लंका गए, अशोक वाटिका में माता सीता को सांत्वना दी और लंका दहन किया; लक्ष्मणजी के मूर्छित होने पर हिमालय से संजीवनी बूटी — पूरा द्रोणगिरि पर्वत — उठा लाए। राम-रावण युद्ध में उन्होंने अहम भूमिका निभाई और भगवान राम के सबसे बड़े सेवक व भक्त बने। माता सीता से उन्हें अष्ट सिद्धि और नव निधि प्राप्त थीं।</p>
+<p>उनकी कृपा पाने के लिए हनुमान चालीसा, बजरंग बाण, सुंदरकांड पाठ और संकटमोचन स्तोत्र का नियमित पाठ किया जाता है। उन्हें संकटमोचन — सभी संकटों को दूर करने वाला — भी कहा जाता है। मंगलवार और शनिवार का दिन विशेष रूप से उनकी पूजा को समर्पित है। श्री रामटेकड़ी तीर्थ में श्रीराम, श्रीलक्ष्मण और माता सीताजी के मंदिर के सामने हनुमानजी का मंदिर बनाया गया है; सामने के बरामदे में भी हनुमानजी की छोटी मूर्ति स्थापित है। प्रभु भक्त सेठ राधाकृष्णजी सिंधी ने मंदिर निर्माण में मुख्य योगदान दिया। हनुमान जयंती चैत्र मास की पूर्णिमा को पूजा-अर्चना और कीर्तन के साथ मनाई जाती है।</p>
+<figure class="" style="margin:1.2rem 0; max-width:420px;">
+  <button class="gallery-item" type="button" data-lightbox="assets/img/jai-hanuman.jpg" data-caption="जय हनुमान">
+    <img src="assets/img/jai-hanuman.jpg" width="960" height="1280" alt="जय हनुमान" loading="lazy">
+  </button>
+  
+</figure>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">राम लक्ष्मण जानकी</h3><p>श्री राम, श्री लक्ष्मण और माता सीताजी का मंदिर तीर्थ में विराजमान है — इसके सामने हनुमानजी का मंदिर बना है।</p>
+<h3 style="font-size:1.2rem; margin:1.4rem 0 .35rem;">राधा कृष्ण</h3><p><em>इस स्थान का विवरण शीघ्र जोड़ा जाएगा।</em></p>
+          </div>
+        </article>
+        <article class="spot" id="panchdev">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 8.5h16L12 3Z"/><path d="M6.5 8.5v9M17.5 8.5v9M12 8.5v9"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>पंचदेव मंदिर</h2>
+<p>बाबाजी ने सतोगुणी माया द्वारा सभी देवी-देवताओं का आवाहन किया; पंचदेव मंदिर में ये देव-विग्रह विराजमान हैं:</p>
+<ul class="chips">
+          <li>विठ्ठल रूक्मिणी</li>
+          <li>सूर्य देवता</li>
+          <li>ब्रह्माजी</li>
+          <li>विष्णु भगवान</li>
+          <li>शिवजी</li>
+          <li>सनकादि</li>
+          <li>गरूड़</li>
+          <li>श्री चन्द्र भगवान</li>
+          <li>राधाकृष्ण</li>
+          <li>राम लक्ष्मण जानकी</li>
+          <li>विठ्ठल भगवान</li>
+          <li>झुलेलालजी</li>
+          <li>दुर्गाजी</li>
+          <li>भैरवनाथ</li>
+          <li>गरूड़</li>
+          <li>हनुमान</li>
+          </ul>
+<p style="margin-top:1rem;"><em>इन देव-विग्रहों का विस्तृत परिचय शीघ्र जोड़ा जाएगा।</em></p>
+          </div>
+        </article>
+        <article class="spot" id="udasin-gupha">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5V12a9 9 0 0 1 18 0v8.5"/><path d="M8 20.5V12a4 4 0 0 1 8 0v8.5"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>ॐ महात्मा मुनि उदासीन गुफा</h2>
+<p><em>इस स्थान का विवरण शीघ्र जोड़ा जाएगा।</em></p>
+          </div>
+        </article>
+        <article class="spot" id="chandra">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 8.5h16L12 3Z"/><path d="M6.5 8.5v9M17.5 8.5v9M12 8.5v9"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>श्री चन्द्र भगवान का मंदिर</h2>
+<p>भगवान श्री चन्द्र जी — जिन्हें बाबा श्री चंद जी या भगवान श्री चंद्र जी भी कहा जाता है — का जन्म ८ सितम्बर १४९४ को सुलतानपुर लोधी (वर्तमान पंजाब, पाकिस्तान) में हुआ था। वे सिख धर्म के संस्थापक गुरु नानक देव जी के ज्येष्ठ पुत्र थे। बचपन से ही उनका झुकाव वैराग्य और आध्यात्म की ओर था; वे एक महान रहस्यवादी संत और योगी थे।</p>
+<p>उदासीन ग्रंथों के अनुसार श्रीचंद्र जी ने देह त्याग नहीं किया, वरन अंतर्ध्यान हो गये; इसीलिए उनका निर्वाण दिवस नहीं मनाया जाता। उदासीन संप्रदाय के अनुसार वे लगभग १२० वर्ष की आयु तक कुमार अवस्था में ही रहे। वे उदासीन धर्म के प्रवर्तक रहे — उदासीन संप्रदाय मानता है कि यह धर्म आदिकाल से चला आ रहा है और सनक, सनंदन, सनातन तथा सनत कुमार ने इसकी शुरुआत की।</p>
+<p>श्रीचंद्र जी ने वेदों का अध्ययन कर सगुण-निर्गुण तथा भक्ति और ज्ञान के समुच्चय सिद्धान्त को समाज में प्रचलित किया। उन्होंने तिब्बत, कश्मीर, सिन्ध, काबुल, कंधार, बलूचिस्तान, अफगानिस्तान, गुजरात, पुरी, कटक, गया आदि स्थानों पर जाकर साधु-संतों के दर्शन किये।</p>
+<p>रामटेकड़ी में भगवान श्री चंद्र जी का मंदिर तथा मूर्ति स्थापना सेठ बाबू दत्तूसिंग और त्रिभुवनसिंगजी परदेशी द्वारा कराई गई। भाद्र शुक्ल नवमी को उनका जन्मोत्सव मनाया जाता है; उस दिन यज्ञ, कीर्तन, अरदास, पूजा, आरती और भंडारा होता है।</p>
+<figure class="" style="margin:1.2rem 0; max-width:420px;">
+  <button class="gallery-item" type="button" data-lightbox="assets/img/shri-chandra-bhagwan.jpg" data-caption="श्री चन्द्र भगवान">
+    <img src="assets/img/shri-chandra-bhagwan.jpg" width="960" height="1280" alt="श्री चन्द्र भगवान" loading="lazy">
+  </button>
+  
+</figure>
+          </div>
+        </article>
+        <article class="spot" id="nanak">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 8.5h16L12 3Z"/><path d="M6.5 8.5v9M17.5 8.5v9M12 8.5v9"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>श्री गुरूनानक देव का मंदिर</h2>
+<p>गुरु नानकदेवजी (१४६९–१५३९) का जन्म सन् १४६९ में पाकिस्तान के लाहौर के पास तलवंडी गाँव में हुआ था। कल्याणचंद जी (मेहता कालू) नामक किसान के घर उनका जन्म हुआ; उनकी माता का नाम तृप्ता था। तलवंडी को अब उनके नाम पर ननकाना साहब कहा जाता है।</p>
+<p>सोलह वर्ष की आयु में सुलखनी देवी के साथ उनका विवाह हुआ। उनके दो पुत्र थे — श्रीचन्द और श्री लक्ष्मीचन्द। वे सिख धर्म के संस्थापक और प्रथम गुरु माने जाते हैं, और उनकी शिक्षाएँ गुरु ग्रंथ साहिब में शामिल हैं।</p>
+<p>उनके तीन मुख्य सिद्धांत हैं — <em>नाम जपो</em> (ईश्वर का स्मरण), <em>किरत करो</em> (ईमानदारी से मेहनत करके आजीविका कमाना), <em>वंड छको</em> (कमाई का हिस्सा जरूरतमंदों के साथ बाँटना)। उन्होंने मानव जाति को प्रेम, भाईचारा और सामाजिक समानता का संदेश दिया। सन् १५३९ में करतारपुर (पंजाब) में उन्होंने मोक्ष प्राप्त किया।</p>
+<p>रामटेकड़ी तीर्थ में गुरु नानकदेवजी उदासीन मंदिर सन् १९४६ में पूर्ण हुआ। इसके निर्माण में मुंबई के कैप्टन कृपालसिंहजी तथा सूबेदार मेजर जोतसिंहजी इत्यादि अनेक सिपाही सरदारों ने भाग लिया।</p>
+<figure class="" style="margin:1.2rem 0; max-width:420px;">
+  <button class="gallery-item" type="button" data-lightbox="assets/img/guru-nanak-dev.jpg" data-caption="श्री गुरु नानकदेवजी">
+    <img src="assets/img/guru-nanak-dev.jpg" width="960" height="1280" alt="श्री गुरु नानकदेवजी" loading="lazy">
+  </button>
+  
+</figure>
+          </div>
+        </article>
+        <article class="spot" id="samadhi-shardaram">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 15c1-3 3-5 5.5-5 2 0 3 1 3 2.5 0 2-2.5 3.5-5 3.5"/><path d="M7 8.5c1.5-1 3-1 4 .5"/></svg></div>
+          <div>
+<h2>सद्गुरू बाबा शारदारामजी का समाधि मंदिर</h2>
+<p>आश्रम के मूलाधार कर्ता-धर्ता एवं संस्थापक श्री श्री १०८ सद्गुरु बाबा शारदाराम उदासीन मुनिजी आषाढ़ शुक्ल ६, संवत् २०२३ (२४ जून १९६६) को ब्रह्मलीन हुए। गुरुदेव की वाणी थी कि समय-संयोग आने पर गुरुकृपा से रामटेकड़ी उनकी अचल समाधि बन जाएगी। समाधि मंदिर का विस्तृत विवरण शीघ्र जोड़ा जाएगा।</p>
+          </div>
+        </article>
+        <article class="spot" id="panchdhuna">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c2.1 2.6 4 4.7 4 7.4a4 4 0 0 1-8 0c0-2.7 1.9-4.8 4-7.4Z"/><path d="M4.5 19.5h15"/><path d="M6.5 19.5a5.5 5.5 0 0 0 11 0"/></svg></div>
+          <div>
+<h2>पंचधुना मंदिर</h2>
+<p>पंचधुना (अधिकतर पंचधूनी या पंचाग्नि के रूप में प्रचलित) हिंदू धर्म और योग में एक अत्यंत कठिन और विशेष प्रकार की अग्नि तपस्या है। इसमें साधक चारों ओर चार हवन कुंड (धूनी) जलाकर और आकाश में तपते सूर्य को पाँचवीं अग्नि मानकर उनके बीच बैठकर ध्यान करता है।</p>
+<p>इस पवित्र साधना के माध्यम से साधक आत्मा की शुद्धि, कर्मों की अशुद्धियों का नाश और उच्चतर आध्यात्मिक अनुभूति प्राप्त करने का प्रयास करता है। प्राचीन शास्त्र तपस्या को ऐसे मार्ग के रूप में वर्णित करते हैं जिससे व्यक्ति सुख-दुख की आसक्ति से मुक्त होकर मुक्ति और ईश्वर के साथ मिलन की ओर बढ़ता है।</p>
+<p>रामटेकड़ी उदासीन आश्रम में कीर्तन, पूजा, आरती और भंडारों का आयोजन किया जाता है। पंचधुना पूर्णाहुति का कार्यक्रम ज्येष्ठ पूर्णिमा के दिन उत्साह के साथ मनाया जाता है।</p>
+<figure class="" style="margin:1.2rem 0; max-width:420px;">
+  <button class="gallery-item" type="button" data-lightbox="assets/img/panchdhuna-mandir.jpg" data-caption="पंचधुना मंदिर">
+    <img src="assets/img/panchdhuna-mandir.jpg" width="960" height="1280" alt="पंचधुना मंदिर" loading="lazy">
+  </button>
+  
+</figure>
+          </div>
+        </article>
+        <article class="spot" id="samadhi-bholaram">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 15c1-3 3-5 5.5-5 2 0 3 1 3 2.5 0 2-2.5 3.5-5 3.5"/><path d="M7 8.5c1.5-1 3-1 4 .5"/></svg></div>
+          <div>
+<h2>सद्गुरू बाबा भोलारामजी का समाधि मंदिर</h2>
+<p><em>इस स्थान का विवरण शीघ्र जोड़ा जाएगा।</em></p>
+          </div>
+        </article>
+        <article class="spot" id="sukh-panth">
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5V12a9 9 0 0 1 18 0v8.5"/><path d="M8 20.5V12a4 4 0 0 1 8 0v8.5"/><path d="M3 20.5h18"/></svg></div>
+          <div>
+<h2>सुख पन्थ लोक गुफा</h2>
+<p>संवत् १९८० (सन् १९२३) में सुख पन्थ लोक गुफा का निर्माण हुआ। शिव-मंदिर के निर्माण से शान्त रामटेकड़ी अशान्त हो गई थी; ईंट, पत्थर और थापी-हथौड़ों का संगीत बज उठा था। मज़दूरों का कोलाहल बाबाजी के भजन-तप-साधना में बाधक प्रतीत हुआ, तब बाबाजी ने आदि धूने को घेरकर उसे गुफा का शान्त रूप दे दिया और इसका नाम <strong>सुख पन्थ लोक गुफा</strong> रखा।</p>
+<p>गुफा के निर्माण के बाद बाबाजी उसमें रहने लगे और भगवत् चिंतन में लीन रहे; नित्य नियम, ध्यान, धारणा आदि भक्तियोग की साधनाओं का अभ्यास करने लगे। महीने में एक बार केवल पूर्णिमा के दिन वे गुफा से बाहर आते और सेवक भक्तों को दर्शन देते। जनता के आग्रह से बाद में अमावस्या और पूर्णिमा — महीने में दो दिन — दर्शन देने लगे। आप चौदह वर्ष तक गुफा में ही भगवत् चिंतन में लीन रहे।</p>
+<p>बाबाजी ने गुफा में निर्गुण रामायण लिखी ही, किन्तु यथावकाश अपनी दैनिक तपस्या से कुछ समय निकालकर हज़ारों दोहे और चौपाइयाँ भी रचीं, जिनमें गहन और अनूठी वाणी द्वारा मनुष्य को जीवन सफल बनाने के साधन बताए गए हैं।</p>
+<figure class="" style="margin:1.2rem 0; max-width:420px;">
+  <button class="gallery-item" type="button" data-lightbox="assets/img/sukh-panth-lok-gupha.jpg" data-caption="सुख पन्थ लोक गुफा">
+    <img src="assets/img/sukh-panth-lok-gupha.jpg" width="960" height="1280" alt="सुख पन्थ लोक गुफा" loading="lazy">
+  </button>
+  
+</figure>
+          </div>
+        </article>
         <article class="spot" id="adi-dhuna">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c2.1 2.6 4 4.7 4 7.4a4 4 0 0 1-8 0c0-2.7 1.9-4.8 4-7.4Z"/><path d="M4.5 19.5h15"/><path d="M6.5 19.5a5.5 5.5 0 0 0 11 0"/></svg>
-          </div>
+          <div class="spot__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c2.1 2.6 4 4.7 4 7.4a4 4 0 0 1-8 0c0-2.7 1.9-4.8 4-7.4Z"/><path d="M4.5 19.5h15"/><path d="M6.5 19.5a5.5 5.5 0 0 0 11 0"/></svg></div>
           <div>
-            <h2>आदि धूना</h2>
-            <p>
-              “हरि इच्छा” कहते ही रामटेकड़ी पर पहला धूना जला था — यही <strong>आदि धूना</strong>
-              है। धूने के उत्तर पार्श्व में ३ × ६ फुट साइज़ का, डेढ़ फुट गहरा खड्डा खोदकर उसमें
-              धूने की भस्म भर दी गई थी। यही बाबाजी का आसन, ओढ़ना और बिछौना था — भस्म पर
-              बैठना, ठंडी रात में भस्म के अंदर घुसकर सो जाना, ऊपर से भस्म ही ओढ़ लेना।
-            </p>
-            <p>
-              आज भी यह भस्मी से भरा हुआ <em>“आदि धूना”</em> और आसन स्मारक के रूप में सुरक्षित,
-              दर्शनीय है। यह रामटेकड़ी की सर्व प्रथम भौतिक स्थापत्य रचना है — उस समय जो ईंट,
-              पत्थर और खड़के थे, वे आज तक खड़क रहे हैं।
-            </p>
-            <ul class="chips">
-              <li><b>स्थान</b> — पहाड़ी का पूर्वोत्तर ढाल</li>
-              <li><b>समय</b> — सन् १९२०</li>
-              <li><b>महत्व</b> — सर्वप्रथम रचना</li>
-            </ul>
+<h2>सन् १९२० · बाबाजी का प्रथम धुना</h2>
+<p>“हरि इच्छा” कहते ही रामटेकड़ी पर पहला धूना जला — यही <strong>आदि धूना</strong> है। धूने के उत्तर पार्श्व में ३ × ६ फुट साइज़ का, डेढ़ फुट गहरा खड्डा खोदकर उसमें धूने की भस्म भर दी गई थी। यही बाबाजी का आसन, ओढ़ना और बिछौना था — भस्म पर बैठना, ठंडी रात में भस्म के अंदर घुसकर सो जाना, ऊपर से भस्म ही ओढ़ लेना।</p>
+<p>आज भी भस्मी से भरा हुआ यह आदि धूना आसन स्मारक के रूप में सुरक्षित, दर्शनीय है। यह रामटेकड़ी की सर्व प्रथम भौतिक स्थापत्य रचना है — उस समय जो ईंट, पत्थर और खड़के थे, वे आज तक खड़क रहे हैं।</p>
           </div>
         </article>
-
-        <!-- 2 -->
-        <article class="spot" id="gupha">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5V12a9 9 0 0 1 18 0v8.5"/><path d="M8 20.5V12a4 4 0 0 1 8 0v8.5"/><path d="M3 20.5h18"/></svg>
-          </div>
-          <div>
-            <h2>सुख पंथ लोक गुफा</h2>
-            <p>
-              शिव-मंदिर के निर्माण से शान्त रामटेकड़ी अशान्त हो गई — ईंट, पत्थर और
-              थापी-हथौड़ों का संगीत बज उठा। मज़दूरों का कोलाहल बाबाजी के भजन-तप-साधना में बाधक
-              प्रतीत हुआ। तब बाबाजी ने आदि धूने को घेरकर उसे गुफा का शान्त रूप दे दिया — और इसका
-              नाम रखा <strong>“सुख पंथ लोक गुफा”</strong>।
-            </p>
-            <p>
-              इस गुफा का निर्माण संवत् १९८० (सन् १९२३) में बाबाजी ने सर्व प्रथम अपने हाथों से
-              किया था। आज भी भस्म से भरा आदि धूना इसी गुफा के भीतर सुरक्षित है।
-            </p>
-            <ul class="chips">
-              <li><b>निर्माण</b> — संवत् १९८० (१९२३)</li>
-              <li><b>निर्माता</b> — बाबाजी स्वयं</li>
-              <li><b>कारण</b> — साधना की शान्ति</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 3 -->
-        <article class="spot" id="chhote-shivji">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 8.5h16L12 3Z"/><path d="M6.5 8.5v9M17.5 8.5v9M12 8.5v9"/><path d="M3 20.5h18"/></svg>
-          </div>
-          <div>
-            <h2>छोटे शिवजी मंदिर</h2>
-            <p>
-              एक भक्त ने नर्मदाजी ओंकारेश्वर से लाया शिवलिंग बाबाजी के आगे रखकर कहा — “हम
-              गृहस्थी लोगों से कोई भगवान का अपराध न बन जाए, इसलिए ये आपके पास रखे जा रहा हूँ।”
-              बाबाजी ने केवल इतना कहा — <strong>“शिवजी अपने आप चलकर आए हैं। इनकी जो इच्छा होगी,
-              वही होगा।”</strong>
-            </p>
-            <p>
-              जब बिलावों और कुत्तों ने शिवजी के पास गंदगी कर दी, तब बाबाजी ने अपने हाथों से
-              पत्थरों और मिट्टी-पानी के गारे से एक चबूतरा बनाया — उन्हीं के लिए आसन-थड़ा। इसी
-              थड़े के पार्श्व में शिवजी का छोटा मंदिर बना, जो गुरु-भक्त सेठ शिवनारायणजी ने
-              भूमि के साथ बाबाजी के चरणों में समर्पित किया।
-            </p>
-            <p>
-              यह मंदिर <em>छोटे शिवजी</em> के नाम से प्रसिद्ध है; बाबाजी के हाथों बने आदि थड़े
-              पर अनगढ़ महादेव की स्थापना की गई।
-            </p>
-            <ul class="chips">
-              <li><b>लिंग</b> — नर्मदा, ओंकारेश्वर से</li>
-              <li><b>थड़ा</b> — बाबाजी के हाथों निर्मित</li>
-              <li><b>समर्पण</b> — सेठ शिवनारायणजी</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 4 -->
-        <article class="spot" id="bade-shivji">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="9.5" rx="3.2" ry="5"/><path d="M4.5 15c0 2.2 3.4 4 7.5 4s7.5-1.8 7.5-4"/><path d="M4.5 15c2.2-1 5-1.4 7.5-1.4s5.3.4 7.5 1.4"/></svg>
-          </div>
-          <div>
-            <h2>बड़े शिवजी मंदिर</h2>
-            <p>
-              बाबाजी की आज्ञा से बड़े शिव-मंदिर का निर्माण कार्य प्रारम्भ हुआ। विशाल मंदिर में
-              <strong>शेष क्षत्रधारी गिरिनाथ भगवान शिव का दिव्य लिंग</strong> स्थापित किया गया —
-              साथ में नंदी, कीर्तिमुख, माता पार्वती तथा गणपति के विग्रह।
-            </p>
-            <p>
-              उसके बाद रामटेकड़ी पर देवालयों की रचना की श्रृंखला ही चल पड़ी, जो आज तक चल रही है।
-              शिवजी प्रसन्न हो कैलाश से आकर रामटेकड़ी पर विराज गए — यही कारण है कि गंगोत्री से जल
-              लेकर रामेश्वर यात्रा करने वाले साधु-सन्त-भक्त आते-जाते समय यहाँ दो-चार दिन विश्राम
-              अवश्य करते हैं।
-            </p>
-            <ul class="chips">
-              <li><b>मुख्य विग्रह</b> — शेष क्षत्रधारी गिरिनाथ शिवलिंग</li>
-              <li><b>साथ</b> — नंदी, कीर्तिमुख, पार्वती, गणपति</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 5 -->
-        <article class="spot" id="gaushala">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8.5c0-2.5 2.4-4.5 5.5-4.5s5.5 2 5.5 4.5"/><path d="M4.5 7.5C3.5 8 3 9 3.2 10c.2 1 1 1.6 2 1.7"/><path d="M19.5 7.5c1 .5 1.5 1.5 1.3 2.5-.2 1-1 1.6-2 1.7"/><path d="M8 12.5c0 4 1.8 8 4 8s4-4 4-8"/></svg>
-          </div>
-          <div>
-            <h2>गौशाला</h2>
-            <p>
-              अपने शरीर में तैंतीस कोटि देवताओं को धारण किए हुए गौमाता भी रामटेकड़ी पर उपस्थित
-              हो गई। प्रारम्भ से आज तक आश्रम में <strong>४० से ५० गौवंश</strong> अवश्य रहते हैं —
-              और आजकल गौशाला का तीसरा परिवर्धन हो रहा है।
-            </p>
-            <p>
-              रामटेकड़ी पर शेष बची सरकारी भूमि भी गौओं के चरागाह तथा खेती-बारी के लिए प्राप्त हो
-              गई। गौसेवा इस आश्रम की सनातन प्रवृत्ति है।
-            </p>
-            <ul class="chips">
-              <li><b>गौवंश</b> — ४० से ५०</li>
-              <li><b>वर्तमान</b> — तीसरा परिवर्धन</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 6 -->
-        <article class="spot" id="bhandar">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6.5h7"/><path d="M9 6.5c-2 2-3.2 4.3-3.2 7A6.2 6.2 0 0 0 12 19.7a6.2 6.2 0 0 0 6.2-6.2c0-2.7-1.2-5-3.2-7"/><path d="M12 3v3.5"/></svg>
-          </div>
-          <div>
-            <h2>भंडार व अन्नक्षेत्र</h2>
-            <p>
-              भगवान के भोग तथा आए-गए साधु-सन्त और भक्तों की सेवा के लिए <strong>बृहत भंडार और
-              कोठार</strong> बन तैयार हो गए — और सभी को अभेद भाव से अन्नजल मिलने लगा। यह परंपरा
-              आज भी चल रही है।
-            </p>
-            <p>
-              रामटेकड़ी पर आने वाले किसी भी दीन-हीन, दुःखी, संसारी, राजा या रंक को अन्न के लिए
-              लौटना नहीं पड़ता — यही इस आश्रम की सतोगुणी माया का स्वभाव है।
-            </p>
-            <ul class="chips">
-              <li><b>भाव</b> — अभेद</li>
-              <li><b>सेवा</b> — साधु-सन्त व भक्त</li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 7 -->
-        <article class="spot" id="gadh">
-          <div class="spot__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.5V9l2-3 2 3 2-3 2 3 2-3 2 3 2-3 2 3v11.5"/><path d="M3 20.5h18"/><path d="M10 20.5v-4a2 2 0 0 1 4 0v4"/></svg>
-          </div>
-          <div>
-            <h2>गढ़ की प्राचीर व मुख्य द्वार</h2>
-            <p>
-              बाबाजी के शिव-संकल्प के साथ ही उनके कठिन तप-पुरुषार्थ से उदासीनगढ़ के रूप में आश्रम
-              की रचना का कार्य सन् १९२१ से प्रारम्भ होकर <strong>गढ़ की विशाल प्राचीर</strong>
-              द्वारा आवेष्ठित होकर सन् १९३६ में पूर्ण हुआ।
-            </p>
-            <p>
-              आवागमन की सुविधा के लिए पहाड़ी को तोड़कर कठिन तप द्वारा बाबाजी की कृपा से पक्का
-              मार्ग बन चुका है — हर प्रकार के वाहन उदासीनगढ़ के मुख्य द्वार तक आ जाते हैं।
-            </p>
-            <ul class="chips">
-              <li><b>निर्माण</b> — १९२१ से १९३६</li>
-              <li><b>पहुँच</b> — मुख्य द्वार तक वाहन</li>
-            </ul>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
@@ -282,33 +299,30 @@
     <div class="wrap">
       <div class="section-head section-head--center reveal">
         <p class="eyebrow eyebrow--center">॥ दर्शन की तैयारी ॥</p>
-        <h2 class="section-title">आश्रम पधारने से पहले</h2>
+        <h2 class="section-title">रामटेकड़ी में दर्शन</h2>
+        <p class="section-sub">श्री तीर्थ रामटेकड़ी — उदासीनगढ़, हड़पसर रोड, पुणे। पुणे शहर से मात्र सात किलोमीटर।</p>
       </div>
 
       <div class="visit-grid">
+        <div class="visit-card visit-card--dark reveal">
+          <span class="visit-card__label">॥ मार्ग ॥</span>
+          <h3>रामटेकड़ी, पुणे</h3>
+          <p>आश्रम जनकोलाहल से दूर, अपने में स्वतंत्र और निरपेक्ष है। मुख्य द्वार तक वाहन पहुँचते हैं; आदि धूना, गुफा और देवालय वहीं निकट हैं।</p>
+          <div class="btn-row" style="margin-top:1.5rem;">
+            <a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&amp;query=Udasin+Baba+Shardaram+Ashram+Ramtekdi+Hadapsar+Pune" target="_blank" rel="noopener">मार्ग देखें</a>
+            <a class="btn btn--ghost-light" href="contact.html">पूरा पता</a>
+          </div>
+        </div>
+
         <div class="visit-card reveal">
           <span class="visit-card__label">॥ स्मरण रखें ॥</span>
           <h3>शान्त, सादगीपूर्ण वातावरण</h3>
           <ul class="checklist">
-            <li>यह आश्रम जनकोलाहल से दूर, अपने में स्वतंत्र और निरपेक्ष है।</li>
             <li>देवालयों में सादगी और श्रद्धा का भाव रखें।</li>
             <li>गौशाला में गौसेवा में सहभागी बनें।</li>
             <li>यात्रा से लौटते साधु-सन्त के लिए भंडारे में अन्नजल उपलब्ध है।</li>
             <li>पहाड़ी पर पक्का मार्ग है — वाहन मुख्य द्वार तक पहुँचते हैं।</li>
           </ul>
-        </div>
-
-        <div class="visit-card visit-card--dark reveal">
-          <span class="visit-card__label">॥ मार्ग ॥</span>
-          <h3>पुणे स्टेशन से रामटेकड़ी</h3>
-          <p>
-            पूना रेलवे स्टेशन से लगभग ७ किलोमीटर पूर्वोत्तर दिशा में, शोलापुर रोड पर हड़पसर बाज़ार
-            से पहले ही दक्षिण हाथ की ओर पहाड़ी दिखाई देती है।
-          </p>
-          <div class="btn-row" style="margin-top:1.5rem;">
-            <a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&amp;query=Udasin+Baba+Shardaram+Ashram+Ramtekdi+Hadapsar+Pune" target="_blank" rel="noopener">मार्ग देखें</a>
-            <a class="btn btn--ghost-light" href="contact.html">पूरा पता</a>
-          </div>
         </div>
       </div>
     </div>
@@ -333,10 +347,14 @@
       <div>
         <h4>दीर्घाएँ</h4>
         <ul class="footer-links">
-          <li><a href="baba-shardaram.html">जीवन परिचय</a></li>
+          <li><a href="parichay.html">आश्रम का संक्षिप्त परिचय</a></li>
+          <li><a href="baba-shardaram.html">बाबा शारदारामजी</a></li>
           <li><a href="ramtekdi-itihas.html">आश्रम का इतिहास</a></li>
-          <li><a href="darshan.html">दर्शनीय स्थल</a></li>
-          <li><a href="gallery.html">चित्र दीर्घा</a></li>
+          <li><a href="darshan.html">मंदिर व दर्शन</a></li>
+          <li><a href="parisar.html">आश्रम परिसर</a></li>
+          <li><a href="granth.html">प्रकाशित ग्रंथ</a></li>
+          <li><a href="gatividhiyan.html">गतिविधियां</a></li>
+          <li><a href="gallery.html">गैलरी</a></li>
           <li><a href="contact.html">संपर्क व मार्ग</a></li>
         </ul>
       </div>
