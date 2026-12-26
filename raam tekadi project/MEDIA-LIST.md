@@ -2,17 +2,17 @@
 
 Site: `D:\deepseek project\raam tekadi project` · Live: https://optimistic-coder.github.io/static-websites/ramtekadi/
 
-**Source folder:** `D:\photo and info` — 78 image files, 13 source PDFs, 4 videos and 1 MP3, all currently present in the site. This list is generated from the actual site files; update it whenever new material is added.
+**Source folder:** `D:\photo and info` — 95 image files, 13 source PDFs, 4 videos and 1 MP3, all currently present in the site. This list is generated from the actual site files; update it whenever new material is added.
 
 ## Summary
 
-- Images in `assets/img/`: **78** (all shown in the gallery)
+- Images in `assets/img/`: **95** (all shown in the gallery)
 - PDF files in `assets/granth/`: **14** (13 books; ‘कर्म योग’ is split into 2 PDF parts)
 - Videos in `assets/video/`: **4**
 - Audio in `assets/audio/`: **1**
 - Gallery: `gallery.html` / `gallery-en.html` · Videos & audio: `media.html` / `media-en.html` · Books: `granth.html` / `granth-en.html`
 
-## 1. Images (78)
+## 1. Images (95)
 
 Column **कहाँ और उपयोग**: pages outside the gallery where the image also appears (`darshan#…` means a section of the मंदिर व दर्शन page; `parisar#…` similarly).
 
@@ -108,6 +108,28 @@ Column **कहाँ और उपयोग**: pages outside the gallery where 
 | 76 | `baba-old-devotees-18.jpg` | `WhatsApp Image 2026-12-20 at 15.23.25.jpeg` | 1151×1599 | 285 KB | सद्गुरु बाबाजी भक्तों के साथ | — |
 | 77 | `parikrama-old-01.jpg` | `श्री तीर्थ रामटेकड़ी की परिक्रमा.jpeg` | 365×383 | 15 KB | श्री तीर्थ रामटेकड़ी की परिक्रमा — पुरातन छायाचित्र | gatividhiyan#utsav |
 | 78 | `parikrama-old-02.jpg` | `श्री तीर्थ रामटेकड़ी की परिक्रमा_.jpeg` | 392×393 | 18 KB | श्री तीर्थ रामटेकड़ी की परिक्रमा — पुरातन छायाचित्र (२) | gatividhiyan#utsav |
+
+### 1.4 महन्ती तिलक एवं गद्दीपति (17)
+
+| # | Site file (`assets/img/`) | Original file (`D:\photo and info`) | Size | Weight | Gallery caption (हिंदी) | कहाँ और उपयोग |
+|---|---|---|---|---|---|---|
+| 79 | `tilak-01-samuh-chitra.jpg` | `WhatsApp Image 2026-12-26 at 22.15.47 (1).jpeg` | 817×598 | 74 KB | महन्ती तिलक के बाद विशिष्ट व्यक्तियों का सामूहिक चित्र | — |
+| 80 | `tilak-02-gaddipati-bholadas.jpg` | `WhatsApp Image 2026-12-26 at 22.15.47.jpeg` | 758×937 | 50 KB | गद्दीपति सर्वेश्वर महन्त बाबा भोलादासजी उदासीन (महन्ती तिलक के समय) | — |
+| 81 | `tilak-03-bhent-sants.jpg` | `WhatsApp Image 2026-12-26 at 22.15.48 (1).jpeg` | 444×687 | 52 KB | महन्ती तिलक समारोह के बाद महन्त भोलादासजी संतों को भेंट करते हुए | — |
+| 82 | `tilak-04-arjit-mehta.jpg` | `WhatsApp Image 2026-12-26 at 22.15.48 (2).jpeg` | 772×478 | 44 KB | श्री अर्जित मेहता व श्रीमती अनुवेन द्वारा महन्त भोलादासजी को तिलक माल्यार्पण | — |
+| 83 | `tilak-05-uttaradhikari-sants.jpg` | `WhatsApp Image 2026-12-26 at 22.15.48.jpeg` | 726×551 | 37 KB | नये महन्त श्री भोलादासजी उदासीन, महन्त दामोदरदासजी (अयोध्या) व महन्त सेवादासजी (हैदराबाद) | — |
+| 84 | `tilak-06-sevadas-tilak.jpg` | `WhatsApp Image 2026-12-26 at 22.15.49 (1).jpeg` | 400×621 | 31 KB | श्री महन्त सेवादासजी भोलादासजी को महन्ती का तिलक कर रहे हैं | — |
+| 85 | `tilak-07-raghuvansh-tilak.jpg` | `WhatsApp Image 2026-12-26 at 22.15.49 (2).jpeg` | 397×624 | 28 KB | बाबा रघुवंश दासजी भोलादासजी को महन्ती का तिलक कर रहे हैं | — |
+| 86 | `tilak-08-samuh-sants.jpg` | `WhatsApp Image 2026-12-26 at 22.15.49.jpeg` | 741×555 | 38 KB | महन्ती तिलक के अवसर पर संतों का सामूहिक चित्र | — |
+| 87 | `tilak-09-samuh-chitra.jpg` | `WhatsApp Image 2026-12-26 at 22.15.50.jpeg` | 851×633 | 57 KB | महन्ती तिलक के अवसर पर लिए गए चित्र में संतगण | — |
+| 88 | `tilak-10-sevadas-tilak-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.47 (1).jpeg` | 808×1278 | 101 KB | श्री महन्त सेवादासजी भोलादासजी को महन्ती का तिलक कर रहे हैं | — |
+| 89 | `tilak-11-samuh-sants-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.47 (2).jpeg` | 1216×960 | 91 KB | महन्ती तिलक के अवसर पर संतों का सामूहिक चित्र | — |
+| 90 | `tilak-12-raghuvansh-tilak-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.47.jpeg` | 786×1279 | 95 KB | बाबा रघुवंश दासजी भोलादासजी को महन्ती का तिलक कर रहे हैं | — |
+| 91 | `tilak-13-uttaradhikari-sants-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.48 (1).jpeg` | 1216×950 | 105 KB | नये महन्त श्री भोलादासजी उदासीन, महन्त दामोदरदासजी (अयोध्या) व महन्त सेवादासजी (हैदराबाद) | — |
+| 92 | `tilak-14-bhent-sants-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.48 (2).jpeg` | 826×1280 | 111 KB | महन्ती तिलक समारोह के बाद महन्त भोलादासजी संतों को भेंट करते हुए | — |
+| 93 | `tilak-15-gaddipati-bholadas-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.48 (3).jpeg` | 1030×1280 | 68 KB | गद्दीपति सर्वेश्वर महन्त बाबा भोलादासजी उदासीन (महन्ती तिलक के समय) | — |
+| 94 | `tilak-16-arjit-mehta-color.jpg` | `WhatsApp Image 2026-12-26 at 22.21.48.jpeg` | 1215×757 | 107 KB | श्री अर्जित मेहता व श्रीमती अनुवेन द्वारा महन्त भोलादासजी को तिलक माल्यार्पण | — |
+| 95 | `tilak-17-raghuvansh-tilak-color-2.jpg` | `WhatsApp Image 2026-12-26 at 22.21.49.jpeg` | 810×1279 | 96 KB | बाबा रघुवंश दासजी भोलादासजी को महन्ती का तिलक कर रहे हैं | — |
 
 ## 2. PDFs (13 books, 14 files)
 
